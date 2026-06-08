@@ -524,4 +524,376 @@
 
     @media (max-width: 720px) {
       .nav-links, .nav-cta { display: none; }
-      .hamburger { display: flex
+      .hamburger { display: flex; }
+      .lang-grid { grid-template-columns: 1fr; max-width: 300px; }
+      .about-stats { grid-template-columns: 1fr 1fr; }
+      .edu-card { flex-direction: column; gap: 14px; }
+    }
+
+    @media (max-width: 480px) {
+      .about-stats { grid-template-columns: 1fr; }
+      .hero-name { font-size: 2.8rem; }
+      .hero-actions { flex-direction: column; align-items: center; }
+      .btn-primary, .btn-outline { width: 100%; max-width: 280px; text-align: center; }
+    }
+
+    /* Stagger delays for reveals */
+    .reveal:nth-child(1) { transition-delay: 0.05s; }
+    .reveal:nth-child(2) { transition-delay: 0.12s; }
+    .reveal:nth-child(3) { transition-delay: 0.19s; }
+    .reveal:nth-child(4) { transition-delay: 0.26s; }
+    .reveal:nth-child(5) { transition-delay: 0.33s; }
+  </style>
+</head>
+<body>
+
+  <!-- Floating background blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">Pooja <span>Kumari</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#languages">Languages</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"      onclick="closeMobile()">About</a>
+    <a href="#education"  onclick="closeMobile()">Education</a>
+    <a href="#skills"     onclick="closeMobile()">Skills</a>
+    <a href="#languages"  onclick="closeMobile()">Languages</a>
+    <a href="#experience" onclick="closeMobile()">Experience</a>
+    <a href="#contact"    onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-avatar-wrap reveal">
+        <div class="hero-avatar-placeholder">PK</div>
+        <div class="hero-badge">✨ Open to Work</div>
+      </div>
+
+      <h1 class="hero-name reveal" style="transition-delay:.1s">
+        Pooja <span>Kumari</span>
+      </h1>
+      <p class="hero-role reveal" style="transition-delay:.18s">
+        Computer Operator &amp; Programming Student
+      </p>
+      <p class="hero-bio reveal" style="transition-delay:.26s">
+        A responsible and organised student ready to bring dedication, digital skills, and a fresh perspective to her first professional role.
+      </p>
+      <div class="hero-actions reveal" style="transition-delay:.34s">
+        <a href="#contact" class="btn-primary">Say Hello 👋</a>
+        <a href="#" class="btn-outline" id="downloadBtn">Download Resume ↓</a>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-line"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <div class="section-tag">About Me</div>
+        <h2 class="section-title">A little bit <em>about me</em></h2>
+        <p>I am a responsible and organised student who takes every task seriously. I believe in continuous learning and giving my best effort in everything I do.</p>
+        <p>I am eager to gain my first professional work experience and contribute meaningfully to any team that gives me the opportunity to grow.</p>
+        <div class="about-highlights">
+          <span class="highlight-pill">🎓 ITI Graduate (2026)</span>
+          <span class="highlight-pill">💻 Computer Skills</span>
+          <span class="highlight-pill">🌐 Trilingual</span>
+          <span class="highlight-pill">📍 SBS Nagar, Punjab</span>
+          <span class="highlight-pill">🌱 Quick Learner</span>
+        </div>
+      </div>
+
+      <div class="about-stats reveal" style="transition-delay:.14s">
+        <div class="stat-card">
+          <div class="stat-number">3+</div>
+          <div class="stat-label">Languages Known</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Computer Skills</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Academic Degrees</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Dedication</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <div style="text-align:center; margin-bottom:48px;" class="reveal">
+      <div class="section-tag">Education</div>
+      <h2 class="section-title">Academic <em>Journey</em></h2>
+      <p class="section-subtitle" style="margin:0 auto;">My educational background that shaped my knowledge and skills.</p>
+    </div>
+
+    <div class="edu-grid">
+      <div class="card edu-card reveal">
+        <div class="edu-icon rose">🎓</div>
+        <div class="edu-body">
+          <div class="edu-degree">Computer Operator and Programming Assistant (COPA)</div>
+          <div class="edu-school">Industrial Training Institute (ITI)</div>
+          <span class="edu-year">2026 — In Progress</span>
+        </div>
+      </div>
+      <div class="card edu-card reveal">
+        <div class="edu-icon lavender">📘</div>
+        <div class="edu-body">
+          <div class="edu-degree">12th Standard — Senior Secondary</div>
+          <div class="edu-school">Punjab School Education Board (PBSE)</div>
+          <span class="edu-year">2021</span>
+        </div>
+      </div>
+      <div class="card edu-card reveal">
+        <div class="edu-icon sky">📗</div>
+        <div class="edu-body">
+          <div class="edu-degree">10th Standard — Matriculation</div>
+          <div class="edu-school">Punjab School Education Board (PBSE)</div>
+          <span class="edu-year">2019</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div style="text-align:center; margin-bottom:48px;" class="reveal">
+      <div class="section-tag">Skills</div>
+      <h2 class="section-title">Computer <em>Skills</em></h2>
+      <p class="section-subtitle" style="margin:0 auto;">Tools and technologies I have learned through my ITI course.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="card skill-item reveal">
+        <div class="skill-icon">⌨️</div>
+        <div class="skill-header">
+          <span class="skill-name">Typing</span>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="card skill-item reveal">
+        <div class="skill-icon">📊</div>
+        <div class="skill-header">
+          <span class="skill-name">MS Excel</span>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80"></div></div>
+      </div>
+      <div class="card skill-item reveal">
+        <div class="skill-icon">📝</div>
+        <div class="skill-header">
+          <span class="skill-name">MS Word</span>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="card skill-item reveal">
+        <div class="skill-icon">📽️</div>
+        <div class="skill-header">
+          <span class="skill-name">Slide Presentation</span>
+          <span class="skill-pct">78%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="78"></div></div>
+      </div>
+      <div class="card skill-item reveal">
+        <div class="skill-icon">📑</div>
+        <div class="skill-header">
+          <span class="skill-name">Spreadsheet</span>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LANGUAGES ===== -->
+  <section id="languages">
+    <div style="text-align:center; margin-bottom:48px;" class="reveal">
+      <div class="section-tag">Languages</div>
+      <h2 class="section-title">Languages I <em>Speak</em></h2>
+    </div>
+
+    <div class="lang-grid" style="margin:0 auto;">
+      <div class="card lang-card reveal">
+        <div class="lang-flag">🇮🇳</div>
+        <div class="lang-name">Hindi</div>
+        <span class="lang-level">Fluent</span>
+      </div>
+      <div class="card lang-card reveal">
+        <div class="lang-flag">🏔️</div>
+        <div class="lang-name">Punjabi</div>
+        <span class="lang-level">Native</span>
+      </div>
+      <div class="card lang-card reveal">
+        <div class="lang-flag">🇬🇧</div>
+        <div class="lang-name">English</div>
+        <span class="lang-level">Working</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div style="text-align:center; margin-bottom:48px;" class="reveal">
+      <div class="section-tag">Experience</div>
+      <h2 class="section-title">Work <em>Experience</em></h2>
+    </div>
+
+    <div class="exp-container">
+      <div class="card exp-card reveal">
+        <div class="exp-header">
+          <div class="exp-role">Fresh Graduate</div>
+          <span class="exp-badge">🌱 Fresher</span>
+        </div>
+        <p class="exp-desc">
+          I am a fresher, currently completing my ITI in Computer Operator and Programming Assistant. While I do not yet have formal work experience, I have developed strong foundational skills in computer operations, MS Office suite, and data entry through my academic training.
+        </p>
+        <div class="exp-looking">
+          <span>🔍</span>
+          I am actively looking forward to gaining my first professional work experience where I can contribute, learn, and grow.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div style="text-align:center; margin-bottom:48px;" class="reveal">
+      <div class="section-tag">Contact</div>
+      <h2 class="section-title">Let's <em>Connect</em></h2>
+      <p class="section-subtitle" style="margin:0 auto;">Feel free to reach out — I'd love to hear from you!</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="card contact-card reveal">
+        <div class="contact-icon-wrap ci-phone">📞</div>
+        <div class="contact-label">Phone</div>
+        <div class="contact-value"><a href="tel:9877036093">+91 98770 36093</a></div>
+      </div>
+      <div class="card contact-card reveal">
+        <div class="contact-icon-wrap ci-email">✉️</div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value"><a href="mailto:pk6588421@gmail.com">pk6588421@gmail.com</a></div>
+      </div>
+      <div class="card contact-card reveal">
+        <div class="contact-icon-wrap ci-location">📍</div>
+        <div class="contact-label">Location</div>
+        <div class="contact-value">Blachaur,<br>SBS Nagar, Punjab</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-name">Pooja Kumari</div>
+    <div class="footer-tagline">Computer Operator &amp; Programming Student · Punjab, India</div>
+    <nav class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#languages">Languages</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-divider"></div>
+    <p class="footer-copy">Made with <span class="footer-heart">♥</span> · © 2026 Pooja Kumari · All rights reserved.</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    /* ---------- Navbar scroll shadow ---------- */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 30);
+    });
+
+    /* ---------- Hamburger / Mobile Menu ---------- */
+    const hamburger   = document.getElementById('hamburger');
+    const mobileMenu  = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+
+    function closeMobile() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    }
+
+    /* ---------- Scroll Reveal ---------- */
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    /* ---------- Skill bar animation ---------- */
+    const skillBars = document.querySelectorAll('.skill-bar-fill');
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const w = entry.target.getAttribute('data-width');
+          entry.target.style.width = w + '%';
+          skillObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    skillBars.forEach(bar => skillObserver.observe(bar));
+
+    /* ---------- Download Resume (print / PDF) ---------- */
+    document.getElementById('downloadBtn').addEventListener('click', e => {
+      e.preventDefault();
+      window.print();
+    });
+
+    /* ---------- Active nav link on scroll ---------- */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 90;
+        if (window.scrollY >= top) current = sec.getAttribute('id');
+      });
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === '#' + current ? 'var(--accent)' : '';
+      });
+    });
+  </script>
+</body>
+</html>
